@@ -5,7 +5,7 @@ An asteroid shooter game made with 4 daisy-chained MAX7219 LED Matrices, a GY-52
 
 ## 🚀 How It Works
 
-The snake starts off in the same position and direction. You use the joystick to control the direction of the snake. The move interval of the snake is fixed with a variable. You press the built-in switch in the joystick to play again if game over. Every time you eat "food", the snake's length gets longer, new food is spawned (with mechanisms that prevent food spawning on the snake), your score is increased by 1, and the buzzer makes a sound effect. If the snake's head collides with the ends of the board or its own body, the game will end, the LCD shows a "Game Over!" message, and a game over sound will sound from the buzzer. 
+Tilt the device left or right to control the spaceship. Try not to get hit by the asteroids! You can either dodge the asteroids for one score point or blast them for two score points! Asteroids fall faster as your score increases. Blast an asteroid by pressing the big red button. With no cheats, the cooldown between each blast is 1 second. With Dev Cheat Tier 1 (activated by connecting Pin 4 to GROUND), pressing the red button releases a burst of 3 bullets instead of one, with a 1 second cooldown between each burst. With Dev Cheat Tier 2 (activated by connecting Pin 5 to GROUND), there is no cooldown at all (gives a machine-gun-like experience). Sound effects will occur from the Passive Buzzer when you blast an asteroid successfully, shoot, win the game (by surviving for 3 straight minutes), or losing (by getting hit by an asteroid). Your score will show on the I2C LCD. The entire game is portable, made possible by a Power MB V2.
 
 ### Hardware
 - **Development Board:** Arduino Nano
@@ -39,7 +39,8 @@ Make sure the required libraries are installed before compiling.
 
 [![Asteroid Shooter](Asteroid_Shooter.png)](Asteroid_Shooter.png)
 
-Note: **The 4 daisy-chained MAX7219 LED Matrix in the Wiring Diagram does not include labels of the pins VCC, GND, CLK, CS, or DIN, so it is recommended you open the simulation of Asteroid Shooter in Wokwi and hover over the pins so you can see their labels.**
+Note: **This wiring diagram was made in Wokwi. Since Wokwi doesn't have a Power MB V2 in the actual build, the wiring diagram is an approximation of the physical build but retains the correct wiring and functionality.**
+Extra note: **The 4 daisy-chained MAX7219 LED Matrix in the Wiring Diagram does not include labels of the pins VCC, GND, CLK, CS, or DIN, so it is recommended you open the simulation of Asteroid Shooter in Wokwi and hover over the pins so you can see their labels.**
 
 A Wire Pinout Table has been also been made for ease of creating this project yourself:
 ## 🔌 Wiring Pinout
